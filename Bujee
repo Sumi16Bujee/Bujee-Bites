@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Bujee Bites - Custom Savory Platters in Johannesburg</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #d2691e; /* earthy tone */
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1590080874309-1b605f3e7e99?ixlib=rb-4.0.1&auto=format&fit=crop&w=1950&q=80'); /* replace with actual image URL */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .about, .menu, .gallery, .contact {
+            background-color: #fff;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #d2691e;
+            margin-bottom: 20px;
+        }
+
+        .about p, .menu p, .contact form {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .menu-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .menu-item {
+            flex: 1 1 300px;
+            background-color: #fafafa;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.05);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #d2691e;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+
+        button:hover {
+            background-color: #b35816;
+        }
+
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        @media(max-width: 768px){
+            .hero h2 {
+                font-size: 2em;
+            }
+            .menu-items {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bujee Bites</h1>
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Savor the Flavors of Johannesburg with Bujee Bites</h2>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>At Bujee Bites, we believe that every celebration deserves a delicious centerpiece. Based in Johannesburg, we specialize in creating custom savory platters that impress and delight. Our passion is sourcing fresh, local ingredients to craft visually appealing and mouthwatering platters tailored to your taste and occasion. Whether it's a corporate event, birthday, or intimate gathering, we’re here to bring flavor and flair to your table.</p>
+    <p><strong>Our Promise:</strong></p>
+    <ul>
+        <li>Fresh, locally sourced ingredients</li>
+        <li>Fully customizable platters</li>
+        <li>Exceptional presentation and taste</li>
+        <li>Friendly, personalized service</li>
+    </ul>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Platters</h2>
+    <div class="menu-items">
+        <div class="menu-item">
+            <h3>The Classic South African</h3>
+            <p>A selection of cheeses, cured meats, nuts, and fresh fruits.</p>
+        </div>
+        <div class="menu-item">
+            <h3>The Vegetarian Delight</h3>
+            <p>An array of fresh vegetables, cheeses, dips, and breadsticks.</p>
+        </div>
+        <div class="menu-item">
+            <h3>The Gourmet Meat Platter</h3>
+            <p>An assortment of artisan cured meats, olives, and dips.</p>
+        </div>
+        <div class="menu-item">
+            <h3>Custom Platters</h3>
+            <p>Tailored to your preferences, including specific themes or dietary requirements.</p>
+        </div>
+    </div>
+    <p style="text-align:center; margin-top:20px;"><strong>Starting from R350. Contact us for custom quotes!</strong></p>
+    <div style="text-align:center; margin-top:10px;">
+        <a href="#contact" style="background-color:#d2691e; color:#fff; padding:10px 20px; border-radius:5px; text-decoration:none;">Order Now</a>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Gallery</h2>
+    <div>
+        <img src="https://images.unsplash.com/photo-1617196035914-25b6f8d4a7f3?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Savory platter 1" />
+        <img src="https://images.unsplash.com/photo-1609914227184-9c7f7f2b9a68?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Savory platter 2" />
+        <img src="https://images.unsplash.com/photo-1618060564916-9b8b0e021fa4?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Event platter" />
+        <img src="https://images.unsplash.com/photo-1578986190646-1b1a8d4f8d66?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Vegetarian platter" />
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Ready to order or request a quote? Fill out the form below or reach us directly:</p>
+    <p style="text-align:center;"><strong>Phone:</strong> +27 123 456 789 | <strong>Email:</strong> info@bujeebites.co.za</p>
+    <p style="text-align:center;"><strong>Location:</strong> Johannesburg, South Africa</p>
+    <form>
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="tel" name="phone" placeholder="Your Phone" />
+        <textarea name="message" rows="4" placeholder="Your Message or Details" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2024 Bujee Bites. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
